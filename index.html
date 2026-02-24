@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LinguaMaster - Learn Languages Anytime, Anywhere. Interactive lessons, speech recognition, gamified quizzes, and multi-language support.">
+    <title>LinguaMaster — Learn Languages Anytime, Anywhere</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ======================== NAVIGATION ======================== -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">🌐</span> Lingua<span class="logo-accent">Master</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#courses" class="nav-link">Courses</a></li>
+                <li><a href="#demo" class="nav-link">Demo</a></li>
+                <li><a href="#auth" class="nav-link nav-cta">Get Started</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ======================== HERO SECTION ======================== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-badge">🚀 #1 Language Learning Platform</span>
+                <h1>Learn Languages <span class="gradient-text">Anytime, Anywhere</span></h1>
+                <p class="hero-subtitle">Master new languages with interactive lessons, AI-powered speech recognition, gamified quizzes, and a global community of learners. Start your journey today!</p>
+                <div class="hero-buttons">
+                    <a href="#auth" class="btn btn-primary">Get Started Free</a>
+                    <a href="#courses" class="btn btn-secondary">Explore Courses</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-number">50+</span><span class="stat-label">Languages</span></div>
+                    <div class="stat"><span class="stat-number">10M+</span><span class="stat-label">Learners</span></div>
+                    <div class="stat"><span class="stat-number">4.9★</span><span class="stat-label">App Rating</span></div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- SVG Hero Illustration -->
+                <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg" class="hero-svg">
+                    <!-- Globe -->
+                    <circle cx="250" cy="200" r="140" fill="url(#globeGrad)" opacity="0.15"/>
+                    <circle cx="250" cy="200" r="110" fill="none" stroke="#4a90d9" stroke-width="1.5" stroke-dasharray="8 6" opacity="0.4"/>
+                    <circle cx="250" cy="200" r="80" fill="none" stroke="#4a90d9" stroke-width="1" stroke-dasharray="5 5" opacity="0.3"/>
+                    <!-- Speech Bubbles -->
+                    <g class="float-anim" style="animation-delay:0s">
+                        <rect x="60" y="60" width="100" height="45" rx="12" fill="#4a90d9" opacity="0.9"/>
+                        <text x="110" y="87" text-anchor="middle" fill="#fff" font-size="14" font-family="Poppins">Hello!</text>
+                    </g>
+                    <g class="float-anim" style="animation-delay:1s">
+                        <rect x="330" y="50" width="110" height="45" rx="12" fill="#2ecc71" opacity="0.9"/>
+                        <text x="385" y="77" text-anchor="middle" fill="#fff" font-size="14" font-family="Poppins">¡Hola!</text>
+                    </g>
+                    <g class="float-anim" style="animation-delay:2s">
+                        <rect x="50" y="260" width="110" height="45" rx="12" fill="#e74c3c" opacity="0.85"/>
+                        <text x="105" y="287" text-anchor="middle" fill="#fff" font-size="14" font-family="Poppins">Bonjour!</text>
+                    </g>
+                    <g class="float-anim" style="animation-delay:0.5s">
+                        <rect x="340" y="270" width="110" height="45" rx="12" fill="#f39c12" opacity="0.9"/>
+                        <text x="395" y="297" text-anchor="middle" fill="#fff" font-size="14" font-family="Poppins">こんにちは</text>
+                    </g>
+                    <g class="float-anim" style="animation-delay:1.5s">
+                        <rect x="180" y="320" width="100" height="45" rx="12" fill="#9b59b6" opacity="0.85"/>
+                        <text x="230" y="347" text-anchor="middle" fill="#fff" font-size="14" font-family="Poppins">Hallo!</text>
+                    </g>
+                    <!-- Central Person -->
+                    <circle cx="250" cy="170" r="30" fill="#4a90d9"/>
+                    <circle cx="250" cy="160" r="18" fill="#fdd9b5"/>
+                    <rect x="232" y="188" width="36" height="45" rx="10" fill="#4a90d9"/>
+                    <!-- Book -->
+                    <rect x="220" y="235" width="60" height="8" rx="3" fill="#2c3e6b"/>
+                    <defs>
+                        <radialGradient id="globeGrad"><stop offset="0%" stop-color="#4a90d9"/><stop offset="100%" stop-color="#1a2550"/></radialGradient>
+                    </defs>
+                </svg>
+            </div>
+        </div>
+        <!-- Decorative blobs -->
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </section>
+
+    <!-- ======================== ABOUT SECTION ======================== -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">About Us</span>
+                <h2>Empowering Global <span class="gradient-text">Communication</span></h2>
+                <p class="section-subtitle">We believe language should never be a barrier. LinguaMaster uses cutting-edge technology to make learning intuitive, fun, and effective.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card animate-on-scroll">
+                    <div class="about-icon">🎯</div>
+                    <h3>Our Mission</h3>
+                    <p>To democratize language learning by providing world-class education tools that are accessible, engaging, and effective for everyone, everywhere.</p>
+                </div>
+                <div class="about-card animate-on-scroll">
+                    <div class="about-icon">🔭</div>
+                    <h3>Our Vision</h3>
+                    <p>A world where language barriers no longer exist — where anyone can communicate confidently across cultures and continents.</p>
+                </div>
+                <div class="about-card animate-on-scroll">
+                    <div class="about-icon">💡</div>
+                    <h3>Why Choose Us?</h3>
+                    <p>AI-powered personalization, proven learning methodology, a vibrant community, and a gamified experience that keeps you motivated every step of the way.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== FEATURES SECTION ======================== -->
+    <section id="features" class="section features">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Features</span>
+                <h2>Everything You Need to <span class="gradient-text">Succeed</span></h2>
+                <p class="section-subtitle">Our platform combines proven methodologies with modern technology to accelerate your learning journey.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon-wrapper">
+                        <svg viewBox="0 0 48 48" width="32" height="32"><rect x="6" y="8" width="36" height="32" rx="4" fill="none" stroke="#4a90d9" stroke-width="2.5"/><line x1="6" y1="18" x2="42" y2="18" stroke="#4a90d9" stroke-width="2"/><circle cx="14" cy="28" r="3" fill="#4a90d9"/><circle cx="24" cy="28" r="3" fill="#2ecc71"/><circle cx="34" cy="28" r="3" fill="#f39c12"/></svg>
+                    </div>
+                    <h3>Interactive Lessons</h3>
+                    <p>Engage with rich multimedia content — audio, video, and interactive exercises designed by expert linguists.</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon-wrapper">
+                        <svg viewBox="0 0 48 48" width="32" height="32"><path d="M24 6C14 6 6 14 6 24s8 18 18 18c2 0 4-1 6-2" fill="none" stroke="#4a90d9" stroke-width="2.5"/><path d="M24 14v10l7 5" fill="none" stroke="#2ecc71" stroke-width="2.5" stroke-linecap="round"/><path d="M34 30c3-1 6 1 7 4s-1 6-4 7" fill="none" stroke="#4a90d9" stroke-width="2" stroke-dasharray="3 2"/></svg>
+                    </div>
+                    <h3>Speech Recognition</h3>
+                    <p>Practice your pronunciation with real-time AI-powered speech analysis and receive instant, accurate feedback.</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon-wrapper">
+                        <svg viewBox="0 0 48 48" width="32" height="32"><rect x="8" y="6" width="32" height="36" rx="4" fill="none" stroke="#4a90d9" stroke-width="2.5"/><line x1="14" y1="16" x2="34" y2="16" stroke="#dce6f1" stroke-width="3" stroke-linecap="round"/><line x1="14" y1="16" x2="26" y2="16" stroke="#2ecc71" stroke-width="3" stroke-linecap="round"/><line x1="14" y1="24" x2="34" y2="24" stroke="#dce6f1" stroke-width="3" stroke-linecap="round"/><line x1="14" y1="24" x2="30" y2="24" stroke="#4a90d9" stroke-width="3" stroke-linecap="round"/><line x1="14" y1="32" x2="34" y2="32" stroke="#dce6f1" stroke-width="3" stroke-linecap="round"/><line x1="14" y1="32" x2="20" y2="32" stroke="#f39c12" stroke-width="3" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Progress Tracking</h3>
+                    <p>Monitor your learning journey with a beautiful dashboard showing streaks, milestones, and detailed analytics.</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon-wrapper">
+                        <svg viewBox="0 0 48 48" width="32" height="32"><polygon points="24,4 30,18 44,18 32,28 36,42 24,34 12,42 16,28 4,18 18,18" fill="none" stroke="#f39c12" stroke-width="2.5"/><circle cx="24" cy="24" r="6" fill="#f39c12" opacity="0.3"/></svg>
+                    </div>
+                    <h3>Gamified Quizzes</h3>
+                    <p>Earn XP, unlock achievements, and compete on leaderboards. Learning has never been this exciting!</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon-wrapper">
+                        <svg viewBox="0 0 48 48" width="32" height="32"><circle cx="24" cy="24" r="18" fill="none" stroke="#4a90d9" stroke-width="2.5"/><ellipse cx="24" cy="24" rx="8" ry="18" fill="none" stroke="#4a90d9" stroke-width="1.5"/><line x1="6" y1="24" x2="42" y2="24" stroke="#4a90d9" stroke-width="1.5"/><line x1="24" y1="6" x2="24" y2="42" stroke="#4a90d9" stroke-width="1.5"/><circle cx="24" cy="24" r="3" fill="#2ecc71"/></svg>
+                    </div>
+                    <h3>Multi-Language Support</h3>
+                    <p>Choose from 50+ languages with courses tailored by native speakers and cultural experts from around the world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== COURSES SECTION ======================== -->
+    <section id="courses" class="section courses">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Popular Courses</span>
+                <h2>Start Learning a <span class="gradient-text">New Language</span></h2>
+                <p class="section-subtitle">Pick from our most popular language courses. Each one is crafted by experts with love and precision.</p>
+            </div>
+            <div class="courses-grid">
+                <!-- Course Cards -->
+                <div class="course-card animate-on-scroll">
+                    <div class="course-flag">🇬🇧</div>
+                    <h3>English</h3>
+                    <p>Master the global language of business, travel, and technology.</p>
+                    <div class="course-meta"><span>📚 120 Lessons</span><span>⭐ 4.9</span></div>
+                    <button class="btn btn-primary btn-sm">Start Learning</button>
+                </div>
+                <div class="course-card animate-on-scroll">
+                    <div class="course-flag">🇪🇸</div>
+                    <h3>Spanish</h3>
+                    <p>Speak the second most spoken native language worldwide.</p>
+                    <div class="course-meta"><span>📚 100 Lessons</span><span>⭐ 4.8</span></div>
+                    <button class="btn btn-primary btn-sm">Start Learning</button>
+                </div>
+                <div class="course-card animate-on-scroll">
+                    <div class="course-flag">🇫🇷</div>
+                    <h3>French</h3>
+                    <p>Discover the language of art, cuisine, and diplomacy.</p>
+                    <div class="course-meta"><span>📚 95 Lessons</span><span>⭐ 4.8</span></div>
+                    <button class="btn btn-primary btn-sm">Start Learning</button>
+                </div>
+                <div class="course-card animate-on-scroll">
+                    <div class="course-flag">🇩🇪</div>
+                    <h3>German</h3>
+                    <p>Learn the language of engineering, philosophy, and innovation.</p>
+                    <div class="course-meta"><span>📚 90 Lessons</span><span>⭐ 4.7</span></div>
+                    <button class="btn btn-primary btn-sm">Start Learning</button>
+                </div>
+                <div class="course-card animate-on-scroll">
+                    <div class="course-flag">🇯🇵</div>
+                    <h3>Japanese</h3>
+                    <p>Explore the rich culture through its beautiful language.</p>
+                    <div class="course-meta"><span>📚 110 Lessons</span><span>⭐ 4.9</span></div>
+                    <button class="btn btn-primary btn-sm">Start Learning</button>
+                </div>
+                <div class="course-card animate-on-scroll">
+                    <div class="course-flag">🇨🇳</div>
+                    <h3>Mandarin</h3>
+                    <p>Unlock the most spoken language on Earth with confidence.</p>
+                    <div class="course-meta"><span>📚 115 Lessons</span><span>⭐ 4.8</span></div>
+                    <button class="btn btn-primary btn-sm">Start Learning</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== INTERACTIVE DEMO SECTION ======================== -->
+    <section id="demo" class="section demo">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Try It Out</span>
+                <h2>Interactive <span class="gradient-text">Vocabulary Quiz</span></h2>
+                <p class="section-subtitle">Experience our learning style! Pick a language and test your vocabulary knowledge with instant feedback.</p>
+            </div>
+            <div class="quiz-container animate-on-scroll">
+                <div class="quiz-header">
+                    <label for="languageSelect">Choose a Language:</label>
+                    <select id="languageSelect">
+                        <option value="spanish">Spanish</option>
+                        <option value="french">French</option>
+                        <option value="german">German</option>
+                    </select>
+                </div>
+                <div class="quiz-body">
+                    <div class="quiz-progress">
+                        <span id="quizProgress">Question 1 / 5</span>
+                        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+                    </div>
+                    <div id="quizQuestion" class="quiz-question">Loading question...</div>
+                    <div id="quizOptions" class="quiz-options">
+                        <!-- Options injected by JS -->
+                    </div>
+                    <div id="quizFeedback" class="quiz-feedback"></div>
+                </div>
+                <div class="quiz-footer">
+                    <div class="quiz-score">Score: <span id="quizScore">0</span> / <span id="quizTotal">5</span></div>
+                    <button id="nextQuestionBtn" class="btn btn-primary btn-sm" disabled>Next Question</button>
+                    <button id="restartQuizBtn" class="btn btn-secondary btn-sm" style="display:none;">Restart Quiz</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== LOGIN / SIGN UP SECTION ======================== -->
+    <section id="auth" class="section auth">
+        <div class="container">
+            <div class="auth-wrapper animate-on-scroll">
+                <div class="auth-left">
+                    <h2>Join <span class="gradient-text">LinguaMaster</span></h2>
+                    <p>Create an account or log in to track your progress, save your favourite courses, and join our global community of language learners.</p>
+                    <ul class="auth-benefits">
+                        <li>✅ Free access to 5 languages</li>
+                        <li>✅ Personalised learning paths</li>
+                        <li>✅ Track your streaks & achievements</li>
+                        <li>✅ Join community challenges</li>
+                    </ul>
+                </div>
+                <div class="auth-right">
+                    <div class="auth-tabs">
+                        <button class="auth-tab active" data-tab="login">Log In</button>
+                        <button class="auth-tab" data-tab="signup">Sign Up</button>
+                    </div>
+                    <!-- Login Form -->
+                    <form id="loginForm" class="auth-form active" novalidate>
+                        <div class="form-group">
+                            <label for="loginEmail">Email Address</label>
+                            <input type="email" id="loginEmail" placeholder="you@example.com" required>
+                            <span class="form-error" id="loginEmailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="loginPassword">Password</label>
+                            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                            <span class="form-error" id="loginPasswordError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Log In</button>
+                        <div class="form-success" id="loginSuccess"></div>
+                    </form>
+                    <!-- Sign Up Form -->
+                    <form id="signupForm" class="auth-form" novalidate>
+                        <div class="form-group">
+                            <label for="signupName">Full Name</label>
+                            <input type="text" id="signupName" placeholder="Jane Doe" required>
+                            <span class="form-error" id="signupNameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="signupEmail">Email Address</label>
+                            <input type="email" id="signupEmail" placeholder="you@example.com" required>
+                            <span class="form-error" id="signupEmailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="signupPassword">Password</label>
+                            <input type="password" id="signupPassword" placeholder="Min. 8 characters" required>
+                            <span class="form-error" id="signupPasswordError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+                        <div class="form-success" id="signupSuccess"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">🌐 Lingua<span class="logo-accent">Master</span></a>
+                    <p>Breaking language barriers with technology. Learn, practice, and connect with the world.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#demo">Try Demo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>📧 support@linguamaster.com</p>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>📍 San Francisco, CA</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook" class="social-icon">
+                            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" fill="currentColor"/></svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="social-icon">
+                            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M23 3a10.9 10.9 0 01-3.14 1.53A4.48 4.48 0 0012 7.5v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" fill="currentColor"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="social-icon">
+                            <svg viewBox="0 0 24 24" width="22" height="22"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+                        </a>
+                        <a href="#" aria-label="YouTube" class="social-icon">
+                            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.94 2C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 001.94-2A29 29 0 0023 12a29 29 0 00-.46-5.58z" fill="currentColor"/><polygon points="9.75,15.02 15.5,12 9.75,8.98" fill="#fff"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LinguaMaster. All rights reserved. Built with ❤️ for language lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
